@@ -1,0 +1,82 @@
+/* Reset defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+  font-family: Impact, 'Arial Narrow Bold', sans-serif
+  background: linear-gradient(135deg, #0f0f0f 0%, #1b1b1b 100%);
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: radial-gradient(circle at top left, #202020 0%, #0f0f0f 70%);
+  padding: 0 20px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+/* Text styling */
+.name {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.name span {
+  color: #00bcd4; /* Accent color */
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+/* Button styling */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #00bcd4;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #019aad;
+  transform: translateY(-3px);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .name {
+    font-size: 2.3rem;
+  }
+  .subtitle {
+    font-size: 1.1rem;
+  }
+}
